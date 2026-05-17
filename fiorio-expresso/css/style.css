@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#FFF8F0;
+    color:#333;
+}
+
+header{
+    background:#4B2E2B;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:#C89B6D;
+}
+
+.banner{
+    height:500px;
+    background:url('../img/banner.jpg') center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.banner-texto{
+    background:rgba(0,0,0,0.5);
+    color:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#C89B6D;
+    color:white;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.sobre, .diferenciais, .titulo-pagina, .tabela-section{
+    text-align:center;
+}
+
+.sobre img{
+    width:80%;
+    max-width:700px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+
+.diferenciais ul{
+    margin-top:20px;
+    list-style:none;
+    gap: 5px;
+}
+
+.cardapio-grid{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:1px solid #ccc;
+    padding:15px;
+}
+
+th{
+    background:#4B2E2B;
+    color:white;
+}
+
+.contato-container{
+    display:flex;
+    gap:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+form{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:400px;
+}
+
+form input, form textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:15px;
+}
+
+button{
+    background:#4B2E2B;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    cursor:pointer;
+}
+
+footer{
+    background:#4B2E2B;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        margin-top:15px;
+    }
+
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+.imagens {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.imagens img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
